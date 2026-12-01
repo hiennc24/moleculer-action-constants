@@ -1421,6 +1421,34 @@ const COLLECTIONS = {
   COD_STATEMENT_COLLECTION_NAME: "cod_statements",
   COD_STATEMENT_UPLOAD_REPOSITORY_NAME: "CodStatementUpload",
   COD_STATEMENT_UPLOAD_COLLECTION_NAME: "cod_statement_uploads",
+
+  // HCM: payslip templates, quy chế lương, nhóm khoản lương, khoán (apis-hcm)
+  PAYSLIP_TEMPLATE_REPOSITORY_NAME: "payslipTemplate",
+  PAYSLIP_TEMPLATE_COLLECTION_NAME: "payslip_templates",
+  SETTING_REGULATION_REPOSITORY_NAME: "settingRegulation",
+  SETTING_REGULATION_COLLECTION_NAME: "setting_regulations",
+  SETTING_REGULATION_CHANGE_LOG_REPOSITORY_NAME: "settingRegulationChangeLog",
+  SETTING_REGULATION_CHANGE_LOG_COLLECTION_NAME: "setting_regulation_change_logs",
+  SALARY_PARENT_CODE_REPOSITORY_NAME: "salaryParentCode",
+  SALARY_PARENT_CODE_COLLECTION_NAME: "salary_parent_codes",
+  PIECE_RATE_JOB_REPOSITORY_NAME: "pieceRateJob",
+  PIECE_RATE_JOB_COLLECTION_NAME: "piece_rate_jobs",
+  PIECE_POLICY_REPOSITORY_NAME: "piecePolicy",
+  PIECE_POLICY_COLLECTION_NAME: "piece_policies",
+  PIECE_OUTPUT_LINE_REPOSITORY_NAME: "pieceOutputLine",
+  PIECE_OUTPUT_LINE_COLLECTION_NAME: "piece_output_lines",
+  PIECE_SHEET_REPOSITORY_NAME: "pieceSheet",
+  PIECE_SHEET_COLLECTION_NAME: "piece_sheets",
+
+  // HRM settings (apis-hrm)
+  SETTING_TIMEKEEPING_RECORD_RULE_REPOSITORY_NAME: "settingTimekeepingRecordRule",
+  SETTING_TIMEKEEPING_RECORD_RULE_COLLECTION_NAME: "setting_timekeeping_record_rules",
+  SETTING_SHIFT_ASSIGNMENT_REPOSITORY_NAME: "settingShiftAssignment",
+  SETTING_SHIFT_ASSIGNMENT_COLLECTION_NAME: "setting_shift_assignments",
+  SETTING_WORKDAY_RULE_REPOSITORY_NAME: "settingWorkdayRule",
+  SETTING_WORKDAY_RULE_COLLECTION_NAME: "setting_workday_rules",
+  SETTING_NATURE_OF_WORK_REPOSITORY_NAME: "settingNatureOfWork",
+  SETTING_NATURE_OF_WORK_COLLECTION_NAME: "setting_nature_of_works",
 };
 
 export default COLLECTIONS;
