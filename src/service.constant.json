@@ -300,7 +300,8 @@
     "ACTION_REJECT_PAYMENT": "rejectPayment",
     "ACTION_UPDATE_PAYMENT": "updatePayment",
     "ACTION_GET_DASHBOARD_TREND": "getDashboardTrend",
-    "ACTION_GET_DASHBOARD_UPCOMING": "getDashboardUpcoming"
+    "ACTION_GET_DASHBOARD_UPCOMING": "getDashboardUpcoming",
+    "ACTION_GET_CUSTOMER_OFFSET_CREDIT": "getCustomerOffsetCredit"
   },
   "SVC_DEBT_TRANSACTIONS": {
     "NAME": "svc-business-partner.debt-transactions",
@@ -480,7 +481,12 @@
     "ACTION_GET_REVENUE_CHART": "getRevenueChart",
     "ACTION_GET_TOP_SALES": "getTopSales",
     "ACTION_GET_REVENUE_STRUCTURE": "getRevenueStructure",
-    "ACTION_GET_EXPENSE_SUMMARY": "getExpenseSummary"
+    "ACTION_GET_EXPENSE_SUMMARY": "getExpenseSummary",
+    "ACTION_GET_DASHBOARD": "getDashboard",
+    "ACTION_GET_STOCK_MOVEMENT": "getStockMovement",
+    "ACTION_GET_STOCK_LEDGER": "getStockLedger",
+    "ACTION_GET_STOCK_VOUCHERS": "getStockVouchers",
+    "ACTION_GET_STOCK_LIST": "getStockList"
   },
   "SVC_ORDERS_PURCHASE_REPORT": {
     "NAME": "svc-orders.purchase-report",
@@ -696,7 +702,16 @@
     "ACTION_UPDATE_ADDITION": "updateAddition",
     "ACTION_GET_LIST": "getListSaleOrder",
     "ACTION_RESCIND": "rescind",
-    "ACTION_AMEND": "amend"
+    "ACTION_AMEND": "amend",
+    "ACTION_GET_SUMMARY": "getSaleOrderSummary",
+    "ACTION_GET_SALE_METHODS": "getSaleMethods",
+    "ACTION_GET_SHORTCUT_SETTINGS": "getSaleOrderShortcutSettings",
+    "ACTION_SUBMIT_FOR_APPROVAL": "submitSaleOrderForApproval",
+    "ACTION_GENERATE_CODE": "generateSaleOrderCode",
+    "ACTION_CHANGE_APPROVER": "changeSaleOrderApprover",
+    "ACTION_REQUEST_CANCELLATION": "requestSaleOrderCancellation",
+    "ACTION_DECIDE_CANCELLATION": "decideSaleOrderCancellation",
+    "ACTION_RESEND_EMAIL": "resendSaleOrderEmail"
   },
   "SVC_SALES_ORDER_DETAILS": {
     "NAME": "svc-sales-order-details"
@@ -1360,7 +1375,11 @@
     "ACTION_V2_UPDATE": "v2Update",
     "ACTION_V2_RENDER": "v2Render",
     "ACTION_V2_REFRESH_COLUMNS": "v2RefreshColumns",
-    "ACTION_V2_APPROVE": "v2Approve"
+    "ACTION_V2_APPROVE": "v2Approve",
+    "ACTION_GET_PIECE_OUTPUT_BOOK": "getPieceOutputBook",
+    "ACTION_PREVIEW_PIECE_OUTPUT_BOOK": "previewPieceOutputBook",
+    "ACTION_SAVE_PIECE_OUTPUT_BOOK": "savePieceOutputBook",
+    "ACTION_SIMULATE_PAYROLL_TEMPLATE_ROW": "simulatePayrollTemplateRow"
   },
   "API_HCM_PAYROLL_ADVANCE": {
     "NAME": "api-hcm.payroll-advances",
@@ -1476,7 +1495,9 @@
     "ACTION_CANCEL": "cancelPayroll",
     "ACTION_RECALL": "recallPayroll",
     "ACTION_GET_APPROVAL_HISTORY": "getApprovalHistory",
-    "ACTION_CAN_APPROVE": "canApprove"
+    "ACTION_CAN_APPROVE": "canApprove",
+    "ACTION_STATUTORY_EXPORT": "statutoryExport",
+    "ACTION_SYNC_TIMESHEET": "syncTimesheet"
   },
   "API_HCM_PAYROLL_DETAILS": {
     "NAME": "api-hcm.payroll-details",
@@ -1776,7 +1797,16 @@
     "ACTION_GET_EMPLOYEES_NOT_CONFIGURED": "getEmployeesNotConfigured",
     "ACTION_GET_LIST_BY_TIMEKEEPING_DETAIL_ID": "getListsByTimekeepingDetailId",
     "ACTION_LOCK_DAY": "lockDay",
-    "ACTION_UNLOCK_DAY": "unlockDay"
+    "ACTION_UNLOCK_DAY": "unlockDay",
+    "ACTION_GET_MONTHLY_SHEET": "getMonthlySheet",
+    "ACTION_EXPORT_MONTHLY_SHEET": "exportMonthlySheet",
+    "ACTION_EXPORT_RECONCILIATION": "exportReconciliation",
+    "ACTION_RECOMPUTE_STANDARD_WORKDAY": "recomputeStandardWorkday",
+    "ACTION_RECOMPUTE_SHIFT_CASCADE_PREVIEW": "recomputeShiftCascadePreview",
+    "ACTION_RECOMPUTE_SHIFT_CASCADE_APPLY": "recomputeShiftCascadeApply",
+    "ACTION_RESYNC_REQUEST_MARKERS": "resyncRequestMarkers",
+    "ACTION_SIMULATE_PUNCH": "simulatePunch",
+    "ACTION_CLEAR_SIMULATED_PUNCHES": "clearSimulatedPunches"
   },
   "API_HCM_TIMEKEEPING_COMPONENTS": {
     "NAME": "api-hcm.timekeeping-components",
@@ -1989,7 +2019,8 @@
     "ACTION_IMPORT": "import",
     "ACTION_EXPORT": "export",
     "ACTION_CREATE": "create",
-    "ACTION_COUNT": "count"
+    "ACTION_COUNT": "count",
+    "ACTION_PATCH_SECTIONS": "patchSections"
   },
   "SVC_ORGANIZATION_EMPLOYEE_CHANGE_HISTORIES": {
     "NAME": "svc-organization.employee-change-histories",
@@ -2660,7 +2691,21 @@
     "ACTION_UPDATE_STATUS": "updateStatus",
     "ACTION_CREATE_ORDER_FROM_CONTRACT": "createOrderFromContract",
     "ACTION_SEND_EMAIL": "sendEmail",
-    "ACTION_GET_CONTENT": "getContractContent"
+    "ACTION_GET_CONTENT": "getContractContent",
+    "ACTION_ADD_DOCUMENTS": "addDocuments",
+    "ACTION_DELETE_DOCUMENT": "deleteDocument",
+    "ACTION_GET_APPENDICES": "getAppendices",
+    "ACTION_GET_APPENDIX_DETAIL": "getAppendixDetail",
+    "ACTION_CREATE_APPENDIX": "createAppendix",
+    "ACTION_UPDATE_APPENDIX": "updateAppendix",
+    "ACTION_DELETE_APPENDIX": "deleteAppendix",
+    "ACTION_UPDATE_APPENDIX_STATUS": "updateAppendixStatus",
+    "ACTION_DUPLICATE": "duplicate",
+    "ACTION_EXPORT_EXCEL": "exportExcel",
+    "ACTION_EXPORT_FILE": "exportFile",
+    "ACTION_GET_NOTES": "getNotes",
+    "ACTION_CREATE_NOTE": "createNote",
+    "ACTION_UPDATE_NOTE": "updateNote"
   },
   "SVC_ADMINISTRATION_LIST_CONTRACT_PRODUCTS": {
     "NAME": "svc-administration-list.contract_products",
@@ -3296,7 +3341,24 @@
     "ACTION_GET_ORDER_PRODUCT_LIST": "getOrderProductList",
     "ACTION_UPDATE_PURCHASE_ORDER_PAYMENT": "updatePayment",
     "ACTION_GET_PURCHASE_ORDERS_BY_SUPPLIER_ID": "getBySupplierIds",
-    "ACTION_GET_PARTNER_RETURNS": "getPartnerReturns"
+    "ACTION_GET_PARTNER_RETURNS": "getPartnerReturns",
+    "ACTION_GENERATE_CODE": "generatePurchaseOrderCode",
+    "ACTION_DELETE": "deletePurchaseOrder",
+    "ACTION_DELETE_MANY": "deleteManyPurchaseOrders",
+    "ACTION_DUPLICATE": "duplicatePurchaseOrder",
+    "ACTION_DOWNLOAD_PDF": "purchase-orders.download-pdf",
+    "ACTION_GET_APPROVAL_RULES": "getPurchaseOrderApprovalRules",
+    "ACTION_UPSERT_APPROVAL_RULES": "upsertPurchaseOrderApprovalRules",
+    "ACTION_GET_APPROVERS": "getPurchaseOrderApprovers",
+    "ACTION_GET_APPROVAL_PREVIEW": "getPurchaseOrderApprovalPreview",
+    "ACTION_GET_RELATED_DOCUMENTS": "getPurchaseOrderRelatedDocuments",
+    "ACTION_GET_PROGRESS": "getPurchaseOrderProgress",
+    "ACTION_REQUEST_CANCELLATION": "requestPurchaseOrderCancellation",
+    "ACTION_SUBMIT_FOR_APPROVAL": "submitPurchaseOrderForApproval",
+    "ACTION_DECIDE_CANCELLATION": "decidePurchaseOrderCancellation",
+    "ACTION_RETRY_APPROVAL_SIDE_EFFECTS": "retryPurchaseOrderApprovalSideEffects",
+    "ACTION_RETRY_CANCELLATION_SIDE_EFFECTS": "retryPurchaseOrderCancellationSideEffects",
+    "ACTION_CHANGE_APPROVER": "changePurchaseOrderApprover"
   },
   "SVC_PURCHASE_ORDER_PRODUCTS": {
     "NAME": "svc-orders.purchase-order-products",
@@ -4098,7 +4160,9 @@
     "ACTION_DELETE_MANY": "shipments.deleteMany",
     "EVENT_STATUS_CHANGED": "transports.shipment.status.changed",
     "EVENT_COD_REMITTED": "transports.shipment.cod.remitted",
-    "EVENT_3PL_CREATED": "transports.shipment.3pl.created"
+    "EVENT_3PL_CREATED": "transports.shipment.3pl.created",
+    "ACTION_PREVIEW_FROM_SALES_ORDER": "shipments.previewFromSalesOrder",
+    "ACTION_CREATE_FROM_SALES_ORDER": "shipments.createFromSalesOrder"
   },
   "SVC_TRANSPORT_CARRIERS": {
     "NAME": "svc-transport.carriers",
@@ -4242,7 +4306,9 @@
     "ACTION_PAYMENT_SUMMARY": "payBatch.paymentSummary",
     "ACTION_UPDATE": "update",
     "ACTION_REMOVE": "remove",
-    "ACTION_DELETE_LINES": "deleteLines"
+    "ACTION_DELETE_LINES": "deleteLines",
+    "ACTION_ADVANCE_CANDIDATES": "advanceCandidates",
+    "ACTION_EMPLOYEE_PAYMENT_HISTORY": "employeePaymentHistory"
   },
   "API_HCM_PAYMENT": {
     "NAME": "api-hcm.payment",
@@ -4254,7 +4320,8 @@
     "ACTION_DOWNLOAD_FILE": "downloadFile",
     "ACTION_REISSUE": "reissue",
     "ACTION_GET_LIST": "getList",
-    "ACTION_GET_DETAIL": "getDetail"
+    "ACTION_GET_DETAIL": "getDetail",
+    "ACTION_CONFIRM_CASH_PAID": "confirmCashPaid"
   },
   "API_HCM_EMPLOYEE_PAYSLIP": {
     "NAME": "api-hcm.employeePayslip",
@@ -4284,7 +4351,8 @@
     "ACTION_TEMPLATE_PREVIEW": "templatePreview",
     "ACTION_APPLY_TEMPLATE": "applyTemplate",
     "ACTION_HTML": "html",
-    "ACTION_HR_HTML": "hrHtml"
+    "ACTION_HR_HTML": "hrHtml",
+    "ACTION_REJECT_EDIT_REQUEST": "rejectEditRequest"
   },
   "API_HCM_REPORTS": {
     "NAME": "api.hcm.reports",
@@ -4344,5 +4412,93 @@
     "ACTION_GET_EMPLOYEE_STANDARDS": "getEmployeeStandards",
     "ACTION_GET_PERIOD_RESULTS": "getPeriodResults",
     "ACTION_PREVIEW_STANDARD": "previewStandard"
+  },
+  "SVC_SHARED_MAIL_CONFIG": {
+    "NAME": "svc-shared.mailConfig",
+    "ACTION_GET": "get",
+    "ACTION_UPDATE": "update",
+    "ACTION_TEST_CONNECTION": "testConnection",
+    "ACTION_GET_FOR_SENDING": "getForSending"
+  },
+  "SVC_PURCHASE_ORDERS_DOCUMENTS": {
+    "NAME": "svc-purchase-orders.documents",
+    "ACTION_EXPORT_EXCEL": "exportPurchaseOrdersExcel",
+    "ACTION_RESOLVE_IMPORTED_PRODUCTS": "resolvePurchaseOrderImportedProducts",
+    "ACTION_GET_PAYMENT_DRAFT": "getPurchaseOrderPaymentDraft",
+    "ACTION_GET_GOODS_RECEIPT_PRODUCTS": "getPurchaseOrderGoodsReceiptProducts"
+  },
+  "SVC_CUSTOMER_DELIVERY_POINTS": {
+    "NAME": "svc-business-partner.customer-delivery-points",
+    "ACTION_LIST": "listDeliveryPoints",
+    "ACTION_ADD": "addDeliveryPoint",
+    "ACTION_UPDATE": "updateDeliveryPoint",
+    "ACTION_REMOVE": "removeDeliveryPoint"
+  },
+  "SVC_CUSTOMER_REPRESENTATIVES": {
+    "NAME": "svc-business-partner.customer-representatives",
+    "ACTION_ADD": "add"
+  },
+  "SVC_SALES_ORDERS_EXPORT": {
+    "NAME": "svc-sales-orders.export",
+    "ACTION_EXPORT_EXCEL": "exportExcel"
+  },
+  "SVC_SALES_ORDERS_IMPORT": {
+    "NAME": "svc-sales-orders.import",
+    "ACTION_GET_TEMPLATE": "getImportTemplate",
+    "ACTION_VALIDATE": "validateImport",
+    "ACTION_COMMIT": "commitImport"
+  },
+  "SVC_SALES_ORDERS_PICKER": {
+    "NAME": "svc-sales-orders.picker",
+    "ACTION_GET_PRODUCT_CANDIDATES": "getProductCandidates",
+    "ACTION_GET_CUSTOMER_LAST_PRICES": "getCustomerLastPrices",
+    "ACTION_RESOLVE_IMPORTED_PRODUCTS": "resolveImportedProducts"
+  },
+  "SVC_SALES_ORDERS_DOCUMENTS": {
+    "NAME": "svc-sales-orders.documents",
+    "ACTION_GET_RELATED_DOCUMENTS": "getRelatedDocuments",
+    "ACTION_GET_PROGRESS": "getProgress",
+    "ACTION_GET_SHORTAGE": "getShortage",
+    "ACTION_CHECK_SHORTAGE": "checkShortage",
+    "ACTION_GET_RECEIPT_DRAFT": "getReceiptDraft",
+    "ACTION_GET_VOUCHER_LINES": "getVoucherLines",
+    "ACTION_RETRY_APPROVAL_SIDE_EFFECTS": "retryApprovalSideEffects",
+    "ACTION_RETRY_CANCELLATION_SIDE_EFFECTS": "retryCancellationSideEffects"
+  },
+  "SVC_SALES_ORDERS_FULFILLMENT": {
+    "NAME": "svc-sales-orders.fulfillment",
+    "ACTION_RECOMPUTE": "recomputeFulfillmentStatus",
+    "ACTION_RECOMPUTE_BATCH": "recomputeFulfillmentStatusBatch"
+  },
+  "SVC_SALES_ORDERS_APPROVAL": {
+    "NAME": "svc-sales-orders.approval",
+    "ACTION_GET_APPROVAL_RULES": "getApprovalRules",
+    "ACTION_UPSERT_APPROVAL_RULES": "upsertApprovalRules",
+    "ACTION_GET_APPROVERS": "getApprovers",
+    "ACTION_GET_APPROVAL_PREVIEW": "getApprovalPreview"
+  },
+  "SVC_SALES_ORDERS_PROFILES": {
+    "NAME": "svc-sales-orders.profiles",
+    "ACTION_GET_CUSTOMER_PROFILE": "getCustomerProfile",
+    "ACTION_GET_EMPLOYEE_PROFILE": "getEmployeeProfile",
+    "ACTION_GET_DEPARTMENT_PROFILE": "getDepartmentProfile"
+  },
+  "SVC_USER_PREFERENCES": {
+    "NAME": "svc-user-preferences",
+    "ACTION_GET_PREFERENCE": "getPreference",
+    "ACTION_UPSERT_PREFERENCE": "upsertPreference",
+    "ACTION_LIST_SAVED_FILTERS": "listSavedFilters",
+    "ACTION_CREATE_SAVED_FILTER": "createSavedFilter",
+    "ACTION_UPDATE_SAVED_FILTER": "updateSavedFilter",
+    "ACTION_DELETE_SAVED_FILTER": "deleteSavedFilter"
+  },
+  "SVC_ORDER_COST_PERIODS": {
+    "NAME": "svc-inventory.order-cost-periods",
+    "ACTION_GET_SETTINGS": "getCostSettings",
+    "ACTION_UPDATE_SETTINGS": "updateCostSettings",
+    "ACTION_GET_PERIOD_STATUS": "getPeriodStatus",
+    "ACTION_RECALCULATE": "recalculatePeriod",
+    "ACTION_LOCK": "lockPeriod",
+    "ACTION_UNLOCK": "unlockPeriod"
   }
 }
