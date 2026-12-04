@@ -1217,6 +1217,7 @@ const PERMISSIONS = {
   SALES_SALES_MANAGEMENT_SALES_REPORTING_ORDER_INVENTORY_LIST: 'sales:sales_management:sales_reporting:order_inventory:list',
   SALES_SALES_MANAGEMENT_SALES_REPORTING_ORDER_INVENTORY_PRINT: 'sales:sales_management:sales_reporting:order_inventory:print',
   SALES_SALES_MANAGEMENT_SALES_REPORTING_ORDER_INVENTORY_READ: 'sales:sales_management:sales_reporting:order_inventory:read',
+  SALES_SALES_MANAGEMENT_SALES_REPORTING_ORDER_INVENTORY_UPDATE: 'sales:sales_management:sales_reporting:order_inventory:update',
   SALES_SALES_MANAGEMENT_SALES_REPORTING_ORDER_STOCK_INVENTORY: 'sales:sales_management:sales_reporting:order_stock_inventory',
   SALES_SALES_MANAGEMENT_SALES_REPORTING_ORDER_STOCK_INVENTORY_FULL: 'sales:sales_management:sales_reporting:order_stock_inventory:*',
   SALES_SALES_MANAGEMENT_SALES_REPORTING_ORDER_STOCK_INVENTORY_DOWNLOAD: 'sales:sales_management:sales_reporting:order_stock_inventory:download',
