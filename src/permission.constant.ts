@@ -302,6 +302,18 @@ const PERMISSIONS = {
   SALES_PRICING_POLICIES_DELETE: "sales:sales_management:pricing_policy:delete",
 
 
+  // ==== HAND-ADDED (not generated) ====
+  // Lot tracking permissions, declared here until the svc-auth catalog regeneration emits them. A regeneration that
+  // includes `warehouse:warehouse_management:lots` must delete this section, or the duplicate keys will not compile.
+  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS: 'warehouse:warehouse_management:lots',
+  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS_FULL: 'warehouse:warehouse_management:lots:*',
+  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS_CHANGE_ISSUE_LOT: 'warehouse:warehouse_management:lots:change_issue_lot',
+  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS_ISSUE_EXPIRED: 'warehouse:warehouse_management:lots:issue_expired',
+  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS_READ: 'warehouse:warehouse_management:lots:read',
+  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS_UPDATE_STATUS: 'warehouse:warehouse_management:lots:update_status',
+  // ==== END HAND-ADDED ====
+
+
   // ==== GENERATED FROM THE svc-auth CATALOG — DO NOT EDIT BELOW ====
   // 903 ids, svc-auth origin/testing. Regenerate: npm run generate:permissions
   ADMINISTRATION: 'administration',
@@ -1296,12 +1308,6 @@ const PERMISSIONS = {
   WAREHOUSE_WAREHOUSE_MANAGEMENT_INVENTORY_MANAGEMENT_INVENTORY_CHECK_UPDATE: 'warehouse:warehouse_management:inventory_management:inventory_check:update',
   WAREHOUSE_WAREHOUSE_MANAGEMENT_INVENTORY_MANAGEMENT_INVENTORY_CHECK_UPDATE_STATUS: 'warehouse:warehouse_management:inventory_management:inventory_check:update_status',
   WAREHOUSE_WAREHOUSE_MANAGEMENT_INVENTORY_MANAGEMENT_INVENTORY_CHECK_UPLOAD: 'warehouse:warehouse_management:inventory_management:inventory_check:upload',
-  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS: 'warehouse:warehouse_management:lots',
-  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS_FULL: 'warehouse:warehouse_management:lots:*',
-  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS_CHANGE_ISSUE_LOT: 'warehouse:warehouse_management:lots:change_issue_lot',
-  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS_ISSUE_EXPIRED: 'warehouse:warehouse_management:lots:issue_expired',
-  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS_READ: 'warehouse:warehouse_management:lots:read',
-  WAREHOUSE_WAREHOUSE_MANAGEMENT_LOTS_UPDATE_STATUS: 'warehouse:warehouse_management:lots:update_status',
   WAREHOUSE_WAREHOUSE_MANAGEMENT_VOUCHERS_MANAGEMENT: 'warehouse:warehouse_management:vouchers_management',
   WAREHOUSE_WAREHOUSE_MANAGEMENT_VOUCHERS_MANAGEMENT_FULL: 'warehouse:warehouse_management:vouchers_management:*',
   WAREHOUSE_WAREHOUSE_MANAGEMENT_VOUCHERS_MANAGEMENT_ORDER_VOUCHERS: 'warehouse:warehouse_management:vouchers_management:order_vouchers',
