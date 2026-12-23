@@ -1379,7 +1379,9 @@
     "ACTION_GET_PIECE_OUTPUT_BOOK": "getPieceOutputBook",
     "ACTION_PREVIEW_PIECE_OUTPUT_BOOK": "previewPieceOutputBook",
     "ACTION_SAVE_PIECE_OUTPUT_BOOK": "savePieceOutputBook",
-    "ACTION_SIMULATE_PAYROLL_TEMPLATE_ROW": "simulatePayrollTemplateRow"
+    "ACTION_SIMULATE_PAYROLL_TEMPLATE_ROW": "simulatePayrollTemplateRow",
+    "ACTION_SUBMIT_FOR_APPROVAL": "submitForApproval",
+    "ACTION_REJECT": "reject"
   },
   "API_HCM_PAYROLL_ADVANCE": {
     "NAME": "api-hcm.payroll-advances",
@@ -1454,7 +1456,9 @@
     "ACTION_UPDATE_MANY_DETAIL": "updateManyDetail",
     "ACTION_DELETE_MANY_DETAIL": "deleteManyDetail",
     "ACTION_GET_EMPLOYEES_NOT_CONFIGURED": "getEmployeesNotConfigured",
-    "ACTION_CALCULATE_TOTAL_TIMESHEET_AMOUNT_FOR_EMPLOYEES": "calculateTotalTimesheetsAmountForEmployees"
+    "ACTION_CALCULATE_TOTAL_TIMESHEET_AMOUNT_FOR_EMPLOYEES": "calculateTotalTimesheetsAmountForEmployees",
+    "ACTION_MATERIALIZE_FROM_ATTENDANCE": "materializeFromAttendance",
+    "ACTION_SYNC_FROM_ATTENDANCE": "syncFromAttendance"
   },
   "API_HCM_PAYROLL_DATA_TIMESHEET_VIEW": {
     "NAME": "api-hcm.payroll-data-timesheet-view",
@@ -1627,6 +1631,99 @@
     "ACTION_GET_OLE_DASHBOARD": "getOLEDashboard",
     "ACTION_GET_PAYROLL_DASHBOARD": "getPayrollDashboard",
     "ACTION_GET_EMPLOYEE_WORKSPACE": "getEmployeeWorkspace"
+  },
+  "API_HCM_BONUS_MECHANISMS": {
+    "NAME": "api-hcm.bonusMechanisms",
+    "ACTION_GET_LIST": "getList",
+    "ACTION_GET_DETAIL": "getDetail",
+    "ACTION_CREATE": "create",
+    "ACTION_UPDATE": "update",
+    "ACTION_DELETE": "delete",
+    "ACTION_SUBMIT": "submit",
+    "ACTION_APPROVE": "approve",
+    "ACTION_REJECT": "reject",
+    "ACTION_STOP": "stop",
+    "ACTION_DUPLICATE": "duplicate",
+    "ACTION_RECIPIENT_SCOPE": "recipientScope",
+    "ACTION_RECIPIENT_PAGE": "recipientPage",
+    "ACTION_RECIPIENT_GROUPS": "recipientGroups",
+    "ACTION_GET_ITEM_RECIPIENTS": "getItemRecipients"
+  },
+  "API_HCM_BONUS_CATALOGS": {
+    "NAME": "api-hcm.bonusCatalogs",
+    "ACTION_GET_LIST": "getList",
+    "ACTION_CREATE": "create",
+    "ACTION_UPDATE": "update"
+  },
+  "API_HCM_BONUS_MEASURE_BOOKS": {
+    "NAME": "api-hcm.bonusMeasureBooks",
+    "ACTION_GET_LIST": "getList",
+    "ACTION_GET_DETAIL": "getDetail",
+    "ACTION_CREATE": "create",
+    "ACTION_GET_LINES": "getLines",
+    "ACTION_SAVE_LINES": "saveLines",
+    "ACTION_DELETE": "delete",
+    "ACTION_SUBMIT": "submit",
+    "ACTION_APPROVE": "approve",
+    "ACTION_REJECT": "reject",
+    "ACTION_UNFINALIZE": "unfinalize",
+    "ACTION_GET_IMPORT_TEMPLATE": "getImportTemplate",
+    "ACTION_IMPORT_EXCEL": "importExcel"
+  },
+  "API_HCM_BONUS_SHEETS": {
+    "NAME": "api-hcm.bonusSheets",
+    "ACTION_GET_LIST": "getList",
+    "ACTION_GET_DETAIL": "getDetail",
+    "ACTION_GET_LINES": "getLines",
+    "ACTION_CREATE": "create",
+    "ACTION_RECOMPUTE": "recompute",
+    "ACTION_ADJUST_LINES": "adjustLines",
+    "ACTION_SUBMIT": "submit",
+    "ACTION_APPROVE": "approve",
+    "ACTION_REJECT": "reject",
+    "ACTION_DELETE": "delete",
+    "ACTION_REQUEST_BUDGET_OVERRIDE": "requestBudgetOverride",
+    "ACTION_APPROVE_BUDGET_OVERRIDE": "approveBudgetOverride"
+  },
+  "API_HCM_BONUS_PAYOUTS": {
+    "NAME": "api-hcm.bonusPayouts",
+    "ACTION_GET_LIST": "getList",
+    "ACTION_PAUSE": "pause",
+    "ACTION_RESUME": "resume",
+    "ACTION_CANCEL": "cancel",
+    "ACTION_SET_PAYROLL_PERIOD": "setPayrollPeriod"
+  },
+  "API_HCM_BONUS_STATISTICS": {
+    "NAME": "api-hcm.bonusStatistics",
+    "ACTION_GET_OVERVIEW": "getOverview",
+    "ACTION_GET_MECHANISM_MONEY": "getMechanismMoney"
+  },
+  "API_HCM_SALARY_PROJECTS": {
+    "NAME": "api-hcm.salaryProjects",
+    "ACTION_GET_LIST": "getList",
+    "ACTION_GET_DETAIL": "getDetail",
+    "ACTION_CREATE": "create",
+    "ACTION_UPDATE": "update",
+    "ACTION_DELETE": "delete",
+    "ACTION_SUBMIT": "submit",
+    "ACTION_APPROVE": "approve",
+    "ACTION_REJECT": "reject",
+    "ACTION_SET_STATUS": "setStatus",
+    "ACTION_MEMBER_PAGE": "memberPage",
+    "ACTION_MEMBER_SUMMARY": "memberSummary"
+  },
+  "API_HCM_PROJECT_ACCEPTANCES": {
+    "NAME": "api-hcm.projectAcceptances",
+    "ACTION_GET_LIST": "getList",
+    "ACTION_GET_DETAIL": "getDetail",
+    "ACTION_SUGGEST_LINES": "suggestLines",
+    "ACTION_CREATE": "create",
+    "ACTION_UPDATE": "update",
+    "ACTION_DELETE": "delete",
+    "ACTION_SUBMIT": "submit",
+    "ACTION_APPROVE": "approve",
+    "ACTION_REJECT": "reject",
+    "ACTION_UNFINALIZE": "unfinalize"
   },
   "API_HCM_OLE": {
     "NAME": "api-hcm.oles",
@@ -1806,7 +1903,20 @@
     "ACTION_RECOMPUTE_SHIFT_CASCADE_APPLY": "recomputeShiftCascadeApply",
     "ACTION_RESYNC_REQUEST_MARKERS": "resyncRequestMarkers",
     "ACTION_SIMULATE_PUNCH": "simulatePunch",
-    "ACTION_CLEAR_SIMULATED_PUNCHES": "clearSimulatedPunches"
+    "ACTION_CLEAR_SIMULATED_PUNCHES": "clearSimulatedPunches",
+    "ACTION_GET_WORKDAYS_IN_RANGE": "getWorkdaysInRange",
+    "ACTION_GET_PAYROLL_SUMMARY_LIST": "getPayrollSummaryList",
+    "ACTION_SAVE_MONTHLY_ADJUSTMENTS": "saveMonthlyAdjustments",
+    "ACTION_GET_MONTHLY_ADJUSTMENT_HISTORY": "getMonthlyAdjustmentHistory",
+    "ACTION_GET_PERIOD_STATUS": "getTimekeepingPeriodStatus",
+    "ACTION_GET_PERIOD": "getTimekeepingPeriod",
+    "ACTION_CLOSE_PERIOD": "closeTimekeepingPeriod",
+    "ACTION_REOPEN_PERIOD": "reopenTimekeepingPeriod",
+    "ACTION_SEND_MONTHLY_CONFIRMATIONS": "sendMonthlyConfirmations",
+    "ACTION_GET_MY_MONTHLY_STATEMENT": "getMyMonthlyStatement",
+    "ACTION_GET_MY_MONTHLY_STATEMENTS": "getMyMonthlyStatements",
+    "ACTION_CONFIRM_MY_MONTHLY_STATEMENT": "confirmMyMonthlyStatement",
+    "ACTION_DISPUTE_MY_MONTHLY_STATEMENT": "disputeMyMonthlyStatement"
   },
   "API_HCM_TIMEKEEPING_COMPONENTS": {
     "NAME": "api-hcm.timekeeping-components",
@@ -1892,7 +2002,8 @@
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_MONTH": "getMonth",
     "ACTION_GET_DETAIL": "getDetail",
-    "ACTION_GET_CURRENT_DATE": "getWorkShiftEmployeesByCurrentDate"
+    "ACTION_GET_CURRENT_DATE": "getWorkShiftEmployeesByCurrentDate",
+    "ACTION_GET_SCHEDULED_DAYS": "getScheduledDays"
   },
   "API_HCM_WORK_SHIFT_ITEMS": {
     "NAME": "api-hcm.work-shift-items",
