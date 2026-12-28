@@ -1146,8 +1146,8 @@
     "ACTION_DELETE_MANY": "deleteMany",
     "ACTION_GET_PAGE_CHILD_ITEMS": "getPageChildItems"
   },
-  "API_HCM_REQUEST_CATEGORY": {
-    "NAME": "api-hcm.request-category",
+  "API_HRM_REQUEST_CATEGORY": {
+    "NAME": "api-hrm.request-category",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_GET_LIST": "getList",
@@ -1167,8 +1167,8 @@
   "API_HCM_COMPULSORY_INSURANCES": {
     "NAME": "api-hcm.compulsoryInsurances"
   },
-  "API_HCM_MOBILE_SETTING": {
-    "NAME": "api-hcm.mobile-settings",
+  "API_HRM_MOBILE_SETTING": {
+    "NAME": "api-hrm.mobile-settings",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
@@ -1176,7 +1176,7 @@
     "ACTION_DELETE_MANY": "deleteMany"
   },
   "SVC_REQUEST_MANAGEMENT": {
-    "NAME": "api-hcm.svc-request-management",
+    "NAME": "api-hrm.svc-request-management",
     "ACTION_SEND": "send",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
@@ -1200,7 +1200,7 @@
     "ACTION_GET_LIST_REQUEST_FOR_EMPLOYEE_RESPONSIBLE": "getPageRequestForEmployeeResponsible"
   },
   "SVC_REQUEST_HISTORY": {
-    "NAME": "api-hcm.svc-request-history",
+    "NAME": "api-hrm.svc-request-history",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_GET_STATISTICS": "GET_STATISTICS",
@@ -1208,7 +1208,7 @@
     "ACTION_SEARCH": "SEARCH"
   },
   "SVC_REQUEST_COMMENT": {
-    "NAME": "api-hcm.svc-request-comments",
+    "NAME": "api-hrm.svc-request-comments",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_DELETE": "delete",
@@ -1217,19 +1217,19 @@
     "ACTION_GET_LIST_BY_REQUEST": "getListByRequest"
   },
   "SVC_REQUEST_PROCESS_APPROVAL": {
-    "NAME": "api-hcm.svc-request-process-approval",
+    "NAME": "api-hrm.svc-request-process-approval",
     "ACTION_GET_LISTS": "getLists",
     "ACTION_UPDATE": "update",
     "ACTION_CREATE": "create",
     "ACTION_DELETE": "delete"
   },
-  "API_HCM_SETTING_LATE_EARLY_THRESHOLDS": {
-    "NAME": "api-hcm.setting-late-early-thresholds",
+  "API_HRM_SETTING_LATE_EARLY_THRESHOLDS": {
+    "NAME": "api-hrm.setting-late-early-thresholds",
     "ACTION_UPDATE": "update",
     "ACTION_GET": "get"
   },
-  "API_HCM_SETTING_LATE_EARLY_THRESHOLD_BOOTSTRAP": {
-    "NAME": "api-hcm.late-early-bootstrap",
+  "API_HRM_SETTING_LATE_EARLY_THRESHOLD_BOOTSTRAP": {
+    "NAME": "api-hrm.late-early-bootstrap",
     "ACTION_RUN_ALL_TENANTS": "runAllTenants",
     "ACTION_RUN_FOR_DOMAIN": "runForDomain"
   },
@@ -1311,7 +1311,7 @@
     "ACTION_GET_LIST": "getList"
   },
   "API_HCM_SETTING_REGULATIONS": {
-    "NAME": "settingRegulations",
+    "NAME": "api-hcm.setting-regulations",
     "ACTION_RESOLVE": "resolveCategory",
     "ACTION_SET_ENTRY": "setEntry",
     "ACTION_REVERT_ENTRY": "revertEntry",
@@ -1336,6 +1336,7 @@
   },
   "API_HCM_PAYROLL_TEMPLATES": {
     "NAME": "api-hcm.payroll-templates",
+    "ACTION_GENERATE_CODE": "generateCode",
     "ACTION_GET_SALARY_RANGE_BY_PAYROLL_TEMPLATE": "getSalaryRangeByPayrollTemplate",
     "ACTION_GET_EMPLOYEES_NOT_CONFIGURED": "getEmployeesNotConfigured",
     "ACTION_GET_DETAIL_WITH_EMPLOYEES": "getDetailWithEmployees",
@@ -1548,6 +1549,7 @@
   },
   "API_HCM_PIECE_POLICIES": {
     "NAME": "api-hcm.piecePolicies",
+    "ACTION_GENERATE_CODE": "generateCode",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
@@ -1561,6 +1563,7 @@
   },
   "API_HCM_PIECE_SHEETS": {
     "NAME": "api-hcm.pieceSheets",
+    "ACTION_GENERATE_CODE": "generateCode",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
@@ -1627,13 +1630,17 @@
     "ACTION_UPDATE": "update",
     "ACTION_GET_SUMMARY": "getSummary",
     "ACTION_GET_STATISTICS": "getStatistics",
-    "ACTION_GET_HR_DASHBOARD": "getHRDashboard",
     "ACTION_GET_OLE_DASHBOARD": "getOLEDashboard",
-    "ACTION_GET_PAYROLL_DASHBOARD": "getPayrollDashboard",
+    "ACTION_GET_PAYROLL_DASHBOARD": "getPayrollDashboard"
+  },
+  "API_HRM_DASHBOARD": {
+    "NAME": "api-hrm.dashboards",
+    "ACTION_GET_HR_DASHBOARD": "getHRDashboard",
     "ACTION_GET_EMPLOYEE_WORKSPACE": "getEmployeeWorkspace"
   },
   "API_HCM_BONUS_MECHANISMS": {
     "NAME": "api-hcm.bonusMechanisms",
+    "ACTION_GENERATE_CODE": "generateCode",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
@@ -1700,6 +1707,7 @@
   },
   "API_HCM_SALARY_PROJECTS": {
     "NAME": "api-hcm.salaryProjects",
+    "ACTION_GENERATE_CODE": "generateCode",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
@@ -1714,6 +1722,7 @@
   },
   "API_HCM_PROJECT_ACCEPTANCES": {
     "NAME": "api-hcm.projectAcceptances",
+    "ACTION_GENERATE_CODE": "generateCode",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_SUGGEST_LINES": "suggestLines",
@@ -1763,8 +1772,8 @@
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_DELETE_MANY": "deleteMany"
   },
-  "API_HCM_SETTING_HOLIDAYS": {
-    "NAME": "api-hcm.setting-holidays",
+  "API_HRM_SETTING_HOLIDAYS": {
+    "NAME": "api-hrm.setting-holidays",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
@@ -1777,8 +1786,8 @@
     "ACTION_GET": "get",
     "ACTION_ADD": "add"
   },
-  "API_HCM_SETTING_WORKING_DAYS": {
-    "NAME": "api-hcm.setting-working-days",
+  "API_HRM_SETTING_WORKING_DAYS": {
+    "NAME": "api-hrm.setting-working-days",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE_MANY": "createMany",
@@ -1786,8 +1795,8 @@
     "ACTION_DELETE_MANY": "deleteMany",
     "ACTION_SYNC_EMPLOYEE": "syncEmployee"
   },
-  "API_HCM_SETTING_LEAVE_TYPES": {
-    "NAME": "api-hcm.setting-leave-types",
+  "API_HRM_SETTING_LEAVE_TYPES": {
+    "NAME": "api-hrm.setting-leave-types",
     "ACTION_GET_LIST_BY_EMPLOYEE": "getListByEmployee",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
@@ -1829,8 +1838,8 @@
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail"
   },
-  "API_HCM_LEAVES": {
-    "NAME": "api-hcm.leaves",
+  "API_HRM_LEAVES": {
+    "NAME": "api-hrm.leaves",
     "ACTION_GET_LIST_BY_EMPLOYEE": "getListByEmployeeId",
     "ACTION_GET_LIST": "getList",
     "ACTION_CREATE": "create",
@@ -1842,8 +1851,8 @@
     "ACTION_RETURN": "return",
     "ACTION_CANCEL": "cancel"
   },
-  "API_HCM_LEAVE_EMPLOYEES": {
-    "NAME": "api-hcm.leave-employees",
+  "API_HRM_LEAVE_EMPLOYEES": {
+    "NAME": "api-hrm.leave-employees",
     "ACTION_UPDATE": "update",
     "ACTION_GET_LIST": "getList",
     "ACTION_LOAD_MORE": "loadMore",
@@ -1857,8 +1866,8 @@
     "ACTION_GET_IMPORT_TEMPLATE": "getImportTemplate",
     "ACTION_IMPORT_EXCEL": "importExcel"
   },
-  "API_HCM_LEAVE_CONFIGS": {
-    "NAME": "api-hcm.leave-configs",
+  "API_HRM_LEAVE_CONFIGS": {
+    "NAME": "api-hrm.leave-configs",
     "ACTION_GET_LIST_BY_EMPLOYEE": "getListByEmployee",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
@@ -1872,13 +1881,13 @@
   "API_HCM_BONUS_CONFIGS": {
     "NAME": "api-hcm.bonusConfigs"
   },
-  "API_HCM_TIMEKEEPING_SETTINGS": {
-    "NAME": "api-hcm.timekeeping-settings",
+  "API_HRM_TIMEKEEPING_SETTINGS": {
+    "NAME": "api-hrm.timekeeping-settings",
     "ACTION_GET_SETTING": "getSetting",
     "ACTION_UPDATE_SETTING": "updateSetting"
   },
-  "API_HCM_TIMEKEEPING_EMPLOYEES": {
-    "NAME": "api-hcm.timekeeping-employees",
+  "API_HRM_TIMEKEEPING_EMPLOYEES": {
+    "NAME": "api-hrm.timekeeping-employees",
     "ACTION_UPDATE": "update",
     "ACTION_IN_SHIFT": "inShift",
     "ACTION_OUT_SHIFT": "outShift",
@@ -1918,8 +1927,8 @@
     "ACTION_CONFIRM_MY_MONTHLY_STATEMENT": "confirmMyMonthlyStatement",
     "ACTION_DISPUTE_MY_MONTHLY_STATEMENT": "disputeMyMonthlyStatement"
   },
-  "API_HCM_TIMEKEEPING_COMPONENTS": {
-    "NAME": "api-hcm.timekeeping-components",
+  "API_HRM_TIMEKEEPING_COMPONENTS": {
+    "NAME": "api-hrm.timekeeping-components",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_PARENT_COMPONENT": "getParentComponent",
     "ACTION_GET_DETAIL": "getDetail",
@@ -1927,8 +1936,8 @@
     "ACTION_UPDATE": "update",
     "ACTION_DELETE_MANY": "deleteMany"
   },
-  "API_HCM_TIMEKEEPING_REQUESTS": {
-    "NAME": "api-hcm.timekeeping-requests",
+  "API_HRM_TIMEKEEPING_REQUESTS": {
+    "NAME": "api-hrm.timekeeping-requests",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
@@ -1948,8 +1957,8 @@
     "ACTION_GET_DATA_TIMEKEEPING_BY_EMPLOYEE": "getDataTimekeepingByEmployee",
     "ACTION_GET_PAGE_EMPLOYEE_WITHOUT_CONFIG": "getPageEmployeeWithoutConfig"
   },
-  "API_HCM_TIMEKEEPING_DETAILS": {
-    "NAME": "api-hcm.timekeeping-details",
+  "API_HRM_TIMEKEEPING_DETAILS": {
+    "NAME": "api-hrm.timekeeping-details",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_GET_LIST": "getList",
@@ -1957,8 +1966,8 @@
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_DELETE_MANY": "deleteMany"
   },
-  "API_HCM_TIMEKEEPING_SUMMARIES": {
-    "NAME": "api-hcm.timekeeping-summaries",
+  "API_HRM_TIMEKEEPING_SUMMARIES": {
+    "NAME": "api-hrm.timekeeping-summaries",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_GET_LIST": "getList",
@@ -1969,8 +1978,8 @@
     "ACTION_VIEW_DASHBOARD": "getDashboard",
     "ACTION_LOAD_MORE_EMPLOYEES_BY_DETAILS": "loadMoreEmployeesByDetails"
   },
-  "API_HCM_TIMEKEEPING_TIMEKEEPERS": {
-    "NAME": "api-hcm.timekeeping-timekeepers",
+  "API_HRM_TIMEKEEPING_TIMEKEEPERS": {
+    "NAME": "api-hrm.timekeeping-timekeepers",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
@@ -1980,8 +1989,8 @@
     "ACTION_GET_APPLIED_GPS": "getAppliedGPS",
     "ACTION_GET_APPLIED_WIFI": "getAppliedWIFI"
   },
-  "API_HCM_SETTING_TIMEKEEPING_METHODS": {
-    "NAME": "api-hcm.setting-timekeeping-methods",
+  "API_HRM_SETTING_TIMEKEEPING_METHODS": {
+    "NAME": "api-hrm.setting-timekeeping-methods",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_GET_LIST": "getList",
@@ -1995,8 +2004,8 @@
     "ACTION_GET_EMPLOYEES_NOT_CONFIGURED": "getEmployeesNotConfigured",
     "ACTION_SYNC_TIMEKEEPING_METHODS_FOR_EMPLOYEES": "syncTimekeepingMethodsForEmployees"
   },
-  "API_HCM_WORK_SHIFT_EMPLOYEES": {
-    "NAME": "api-hcm.work-shift-employees",
+  "API_HRM_WORK_SHIFT_EMPLOYEES": {
+    "NAME": "api-hrm.work-shift-employees",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_GET_LIST": "getList",
@@ -2005,16 +2014,16 @@
     "ACTION_GET_CURRENT_DATE": "getWorkShiftEmployeesByCurrentDate",
     "ACTION_GET_SCHEDULED_DAYS": "getScheduledDays"
   },
-  "API_HCM_WORK_SHIFT_ITEMS": {
-    "NAME": "api-hcm.work-shift-items",
+  "API_HRM_WORK_SHIFT_ITEMS": {
+    "NAME": "api-hrm.work-shift-items",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_DELETE_MANY": "deleteMany"
   },
-  "API_HCM_WORK_SHIFTS": {
-    "NAME": "api-hcm.work-shifts",
+  "API_HRM_WORK_SHIFTS": {
+    "NAME": "api-hrm.work-shifts",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_CANCEL": "cancel",
@@ -2026,8 +2035,8 @@
     "ACTION_GET_DASHBOARD_STATISTICS": "viewDashboard",
     "ACTION_GET_PENDING_EMPLOYEES": "getPendingEmployees"
   },
-  "API_HCM_BUSINESS_TRIP": {
-    "NAME": "api-hcm.business-trips",
+  "API_HRM_BUSINESS_TRIP": {
+    "NAME": "api-hrm.business-trips",
     "ACTION_SEND": "sendBusinessTrip",
     "ACTION_GET_LIST": "getBusinessTrips",
     "ACTION_CREATE": "createBusinessTrip",
@@ -2043,13 +2052,13 @@
     "ACTION_GET_LIST_BY_EMPLOYEE": "getBusinessTripsByEmployeeId",
     "ACTION_GET_CALENDAR": "getCalendar"
   },
-  "API_HCM_SETTING_BUSINESS_TRIP": {
-    "NAME": "api-hcm.setting-business-trips",
+  "API_HRM_SETTING_BUSINESS_TRIP": {
+    "NAME": "api-hrm.setting-business-trips",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_UPDATE": "update"
   },
-  "API_HCM_SETTING_WORK_SHIFT_REGISTRATIONS": {
-    "NAME": "api-hcm.setting-work-shift-registrations",
+  "API_HRM_SETTING_WORK_SHIFT_REGISTRATIONS": {
+    "NAME": "api-hrm.setting-work-shift-registrations",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_UPDATE": "update"
   },
@@ -2102,8 +2111,7 @@
     "ACTION_SWITCH_ORG": "switchOrg",
     "ACTION_REGISTER_TRIAL": "registerTrial",
     "ACTION_GET_MY_PROFILE": "getMyProfile",
-    "ACTION_UPDATE_MY_PROFILE": "updateMyProfile",
-    "ACTION_BULK_UPDATE_ACCOUNT_STATUS": "bulkUpdateAccountStatus"
+    "ACTION_UPDATE_MY_PROFILE": "updateMyProfile"
   },
   "SVC_ORGANIZATION_EMPLOYEES": {
     "NAME": "svc-organization.employees",
@@ -3398,8 +3406,8 @@
     "NAME": "api-workflows.permission-actions",
     "ACTION_GET_PERMISSION_ACTIONS": "get-list"
   },
-  "API_HCM_SETTING_APPROVES": {
-    "NAME": "api-hcm.setting-approves",
+  "API_HRM_SETTING_APPROVES": {
+    "NAME": "api-hrm.setting-approves",
     "ACTION_GET": "getSettingApprove",
     "ACTION_UPDATE": "updateSettingApprove",
     "ACTION_GET_MANAGEMENT": "getManagement"
@@ -4069,8 +4077,8 @@
     "EVENT_RUN_COMPLETED": "ai-platform.raw-data-process.completed",
     "EVENT_RUN_FAILED": "ai-platform.raw-data-process.failed"
   },
-  "SVC_OBSERVABILITY_AUDIT_QUERY": {
-    "NAME": "audit-query",
+  "SVC_SHARED_AUDIT_QUERY": {
+    "NAME": "svc-shared.audit-query",
     "ACTION_LIST": "list",
     "ACTION_BY_REQUEST_ID": "byRequestId",
     "ACTION_STATS": "stats",
@@ -4376,26 +4384,26 @@
     "ACTION_LIST_DISTRICTS": "address.districts",
     "ACTION_LIST_WARDS": "address.wards"
   },
-  "API_HCM_SETTING_REQUEST_GENERALS": {
-    "NAME": "api-hcm.setting-request-generals",
+  "API_HRM_SETTING_REQUEST_GENERALS": {
+    "NAME": "api-hrm.setting-request-generals",
     "ACTION_GET": "get",
     "ACTION_UPDATE": "update"
   },
-  "API_HCM_SETTING_APPROVAL_DELEGATIONS": {
-    "NAME": "api-hcm.setting-approval-delegations",
+  "API_HRM_SETTING_APPROVAL_DELEGATIONS": {
+    "NAME": "api-hrm.setting-approval-delegations",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_DELETE_MANY": "deleteMany"
   },
-  "API_HCM_SETTING_OVERTIMES": {
-    "NAME": "api-hcm.setting-overtimes",
+  "API_HRM_SETTING_OVERTIMES": {
+    "NAME": "api-hrm.setting-overtimes",
     "ACTION_GET": "get",
     "ACTION_UPDATE": "update"
   },
-  "API_HCM_SETTING_OVERTIME_DOCUMENTS": {
-    "NAME": "api-hcm.setting-overtime-documents",
+  "API_HRM_SETTING_OVERTIME_DOCUMENTS": {
+    "NAME": "api-hrm.setting-overtime-documents",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
@@ -4466,14 +4474,14 @@
     "ACTION_REJECT_EDIT_REQUEST": "rejectEditRequest"
   },
   "API_HCM_REPORTS": {
-    "NAME": "api.hcm.reports",
+    "NAME": "api-hcm.reports",
     "ACTION_GENERATE_TAX": "generateTaxReport",
     "ACTION_GENERATE_INSURANCE": "generateInsuranceReport",
     "ACTION_GENERATE_LABOR": "generateLaborReport",
     "ACTION_GET_HISTORY": "getHistory",
     "ACTION_GET_BY_ID": "getById"
   },
-  "API_HCM_LEAVE_ACCRUAL_JOB": {
+  "API_HRM_LEAVE_ACCRUAL_JOB": {
     "NAME": "leave-accrual-job",
     "ACTION_RUN_MONTHLY": "runMonthly",
     "ACTION_RUN_MONTHLY_ALL_TENANTS": "runMonthlyAllTenants",
@@ -4481,8 +4489,8 @@
     "ACTION_RUN_EXPIRY": "runExpiry",
     "ACTION_RUN_SENIORITY": "runSeniority"
   },
-  "API_HCM_LEAVE_ACCRUAL_BOOTSTRAP": {
-    "NAME": "api-hcm.leave-accrual-bootstrap",
+  "API_HRM_LEAVE_ACCRUAL_BOOTSTRAP": {
+    "NAME": "api-hrm.leave-accrual-bootstrap",
     "ACTION_REGISTER_CRONS_ALL_TENANTS": "registerCronsAllTenants",
     "ACTION_REGISTER_CRONS_FOR_DOMAIN": "registerCronsForDomain"
   },
@@ -4491,29 +4499,29 @@
     "ACTION_GET": "get",
     "ACTION_UPDATE": "update"
   },
-  "API_HCM_SETTING_NATURE_OF_WORKS": {
-    "NAME": "api-hcm.setting-nature-of-works",
+  "API_HRM_SETTING_NATURE_OF_WORKS": {
+    "NAME": "api-hrm.setting-nature-of-works",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_DELETE_MANY": "deleteMany"
   },
-  "API_HCM_SETTING_SHIFT_ASSIGNMENTS": {
-    "NAME": "api-hcm.setting-shift-assignments",
+  "API_HRM_SETTING_SHIFT_ASSIGNMENTS": {
+    "NAME": "api-hrm.setting-shift-assignments",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
     "ACTION_UPDATE": "update",
     "ACTION_DELETE_MANY": "deleteMany"
   },
-  "API_HCM_SETTING_TIMEKEEPING_RECORD_RULES": {
-    "NAME": "api-hcm.setting-timekeeping-record-rules",
+  "API_HRM_SETTING_TIMEKEEPING_RECORD_RULES": {
+    "NAME": "api-hrm.setting-timekeeping-record-rules",
     "ACTION_GET": "get",
     "ACTION_UPDATE": "update"
   },
-  "API_HCM_SETTING_WORKDAY_RULES": {
-    "NAME": "api-hcm.setting-workday-rules",
+  "API_HRM_SETTING_WORKDAY_RULES": {
+    "NAME": "api-hrm.setting-workday-rules",
     "ACTION_GET_LIST": "getList",
     "ACTION_GET_DETAIL": "getDetail",
     "ACTION_CREATE": "create",
